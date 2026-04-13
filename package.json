@@ -1,0 +1,25 @@
+{
+  "name": "api-poliglota",
+  "version": "1.0.0",
+  "description": "API em Node.js com Arquitetura em Camadas, usando MySQL e MongoDB",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "mysql",
+    "mongodb",
+    "docker"
+  ],
+  "author": "Jotta",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "express": "^4.19.0",
+    "mongoose": "^8.3.0",
+    "mysql2": "^3.9.0"
+  }
+}
